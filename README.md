@@ -4,13 +4,8 @@
 
 🎓 B.Tech in Computer Science & Cybersecurity
 
-🌱 Currently learning
 
-- Advanced Python
-- FastAPI
-- React
-- System Design
-- Cloud Computing
+
 
 ---
 
@@ -21,6 +16,8 @@
 - React
 - FastAPI
 - PostgreSQL
+- System Design
+- Cloud Computing
 - MySQL
 - Git
 - Linux
